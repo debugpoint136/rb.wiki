@@ -76,3 +76,9 @@ index.html
 .clb:hover {background-color:#918891;}
 ```
 ***
+![](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/yie_ntu8.png)
+![](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/uwi7-06j.png)
+***
+![](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/5g9bpp_w.png)
+![](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/-2c8rf1u.png)
+
