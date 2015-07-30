@@ -37,7 +37,7 @@ regionSpacing.color='#333333';
 
 
 <body style='margin:0px;background-color:#0A2933;color:#FCF4DC;font-family: "Exo 2", "Helvetica Neue", Helvetica, sans-serif;' onload='readygo()'>
-```
+
 Deactivating the background color and color -
 ```
 <body style='margin:0px;font-family: "Exo 2", "Helvetica Neue", Helvetica, sans-serif;' onload='readygo()'>
