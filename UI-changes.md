@@ -1,0 +1,49 @@
+Alethiometer
+![title](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/d5lwrzp3.png)
+
+this menu
+![title](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/uocclp1i.png)
+***
+`styles.css`
+![title](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/n1v5fxmo.png)
+![title](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/vymbfyj6.png)
+***
+
+```
+border-radius: 21px 21px 21px 21px;
+-moz-border-radius: 21px 21px 21px 21px;
+-webkit-border-radius: 21px 21px 21px 21px;
+border: 2px solid #3b49a8;
+
+-webkit-box-shadow: 10px 10px 19px -5px rgba(168,159,168,1);
+-moz-box-shadow: 10px 10px 19px -5px rgba(168,159,168,1);
+box-shadow: 10px 10px 19px -5px rgba(168,159,168,1);
+```
+***
+![title](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/gv1rsih0.png)
+**alethiometer.js**
+![title](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/ff8j2wft.png)
+***
+![title](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/yq4dy_go.png)
+![title](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/llcr0pvi.png)
+***
+![](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/_y-8g2ny.png)
+![title](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/73jk6cjg.png)
+![title](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/wbgfq3-v.png)
+***
+![title](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/2ddgof-j.png)
+index.html
+![title](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/b7sp9-fd.png)
+***
+![title](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/5dsgtkao.png)
+index.html
+```
+.tkentry_inactive {color:rgba(106,98,106,0.3);}
+```
+***
+![title](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/a-fcd3l-.png)
+```
+index.html
+.clb:hover {background-color:#918891;}
+```
+***
