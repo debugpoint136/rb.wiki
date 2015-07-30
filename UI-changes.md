@@ -1,4 +1,42 @@
 ```
+
+## index.html 
+![title](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/theph3qp.png)
+![title](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/24rm6fqh.png)
+***
+![title](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/i7u64y6r.png)
+![title](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/s6dg67q3.png)
+***
+![title](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/5xl347v-.png)
+**Background of cloak**
+![title](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/amf2vifl.png)
+***
+
+![title](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/2-v-epob.png)
+```
+line 3380
+menu.style.backgroundColor='rgba(132, 113, 98, 0.6)';
+```
+***
+![title](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/e5lt44e_.png)
+```
+3330
+colorCentral.pagebg='rgb(255, 170, 77)';
+```
+***
+![title](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/nwru7raz.png)
+readygo - line 2
+```
+colorCentral.background='#FFFFFF';
+```
+***
+![title](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/vi45xvje.png)
+```
+regionSpacing.color='#333333';
+```
+***
+
+
 <body style='margin:0px;background-color:#0A2933;color:#FCF4DC;font-family: "Exo 2", "Helvetica Neue", Helvetica, sans-serif;' onload='readygo()'>
 ```
 Deactivating the background color and color -
