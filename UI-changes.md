@@ -1,3 +1,32 @@
+```
+<body style='margin:0px;background-color:#0A2933;color:#FCF4DC;font-family: "Exo 2", "Helvetica Neue", Helvetica, sans-serif;' onload='readygo()'>
+```
+Deactivating the background color and color -
+```
+<body style='margin:0px;font-family: "Exo 2", "Helvetica Neue", Helvetica, sans-serif;' onload='readygo()'>
+```
+***
+```
+<td valign=top style='background-color:#536870;'>
+```
+![title](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/h_0otouo.png)
+***
+![title](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/wba-03ec.png)
+![title](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/veg-0ztl.png)
+***
+![title](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/l4-2av56.png)
+![title](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/4kgdk71b.png)
+***
+![title](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/7jru3_ee.png)
+![title](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/sfiit1i4.png)
+***
+![title](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/pamaphwb.png)
+styles.css
+
+**All this text - **
+![title](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/r75lp3uh.png)
+***
+
 Alethiometer
 ![title](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/d5lwrzp3.png)
 
