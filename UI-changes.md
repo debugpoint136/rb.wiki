@@ -7,7 +7,9 @@
 ![title](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/s6dg67q3.png)
 ***
 ![title](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/5xl347v-.png)
+
 **Background of cloak**
+#### alethiometer
 ![title](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/amf2vifl.png)
 ***
 
