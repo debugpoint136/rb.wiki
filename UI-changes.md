@@ -133,3 +133,5 @@ index.html
 ![](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/9fw4htkn.png)
 ![](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/df1osiqe.png)
 ***
+##### base.js
+![](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/e9fl6-0t.png)
