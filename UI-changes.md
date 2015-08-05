@@ -37,7 +37,7 @@ regionSpacing.color='#333333';
 ```
 ***
 
-
+##### index.html
 <body style='margin:0px;background-color:#0A2933;color:#FCF4DC;font-family: "Exo 2", "Helvetica Neue", Helvetica, sans-serif;' onload='readygo()'>
 
 Deactivating the background color and color -
@@ -50,6 +50,8 @@ Deactivating the background color and color -
 ```
 ![title](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/h_0otouo.png)
 ***
+**alethiometer.js**
+
 ![title](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/wba-03ec.png)
 ![title](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/veg-0ztl.png)
 ***
