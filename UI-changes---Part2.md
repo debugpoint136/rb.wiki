@@ -16,6 +16,8 @@ style.css
 ```
 ***
 
+
+**index.html**
 ```
 <div id="headerdiv" style="padding: 20px;
 ```
