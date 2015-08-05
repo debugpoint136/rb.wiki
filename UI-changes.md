@@ -137,3 +137,6 @@ index.html
 ***
 ##### base.js
 ![](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/e9fl6-0t.png)
+
+**Completing retrofitting the changes back to modules**
+![](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/ao0us76j.png)
